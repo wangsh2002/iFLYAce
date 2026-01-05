@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Mac OS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Project specific
+checkpoints/
+data/
+models_cache/
+*.pt
+*.pth
+*.bin
